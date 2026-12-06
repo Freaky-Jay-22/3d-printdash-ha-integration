@@ -1,0 +1,142 @@
+{
+  "entity": {
+    "sensor": {
+      "status": {
+        "default": "mdi:printer-3d",
+        "state": {
+          "off": "mdi:power-plug-off",
+          "offline": "mdi:printer-3d-off",
+          "printing": "mdi:printer-3d-nozzle",
+          "paused": "mdi:pause-circle-outline",
+          "finished": "mdi:check-circle-outline",
+          "failed": "mdi:alert-circle-outline",
+          "cancelled": "mdi:close-circle-outline",
+          "error": "mdi:alert-circle-outline",
+          "preparing": "mdi:progress-wrench"
+        }
+      },
+      "progress": {
+        "default": "mdi:progress-helper"
+      },
+      "remaining": {
+        "default": "mdi:timer-sand"
+      },
+      "finish": {
+        "default": "mdi:clock-check-outline"
+      },
+      "layer": {
+        "default": "mdi:layers-triple-outline"
+      },
+      "file": {
+        "default": "mdi:file-cad-box"
+      },
+      "power": {
+        "default": "mdi:flash"
+      },
+      "temp_nozzle": {
+        "default": "mdi:printer-3d-nozzle-heat"
+      },
+      "temp_tool": {
+        "default": "mdi:printer-3d-nozzle-heat"
+      },
+      "temp_bed": {
+        "default": "mdi:radiator"
+      },
+      "temp_chamber": {
+        "default": "mdi:thermometer"
+      },
+      "ams_humidity": {
+        "default": "mdi:water-percent"
+      },
+      "ams_temperature": {
+        "default": "mdi:thermometer"
+      },
+      "slot": {
+        "default": "mdi:printer-3d-nozzle-outline"
+      },
+      "spools": {
+        "default": "mdi:package-variant-closed"
+      },
+      "spools_low": {
+        "default": "mdi:package-variant-closed-remove"
+      },
+      "filament_kg": {
+        "default": "mdi:weight-kilogram"
+      },
+      "dryer_state": {
+        "default": "mdi:tumble-dryer",
+        "state": {
+          "drying": "mdi:heat-wave",
+          "paused": "mdi:pause-circle-outline",
+          "offline": "mdi:lan-disconnect"
+        }
+      },
+      "dryer_temperature": {
+        "default": "mdi:thermometer"
+      },
+      "dryer_humidity": {
+        "default": "mdi:water-percent"
+      },
+      "dryer_remaining": {
+        "default": "mdi:timer-sand"
+      }
+    },
+    "binary_sensor": {
+      "online": {
+        "default": "mdi:lan-connect",
+        "state": {
+          "off": "mdi:lan-disconnect"
+        }
+      },
+      "printing": {
+        "default": "mdi:printer-3d-nozzle"
+      },
+      "problem": {
+        "default": "mdi:alert-circle-outline"
+      }
+    },
+    "button": {
+      "pause": {
+        "default": "mdi:pause"
+      },
+      "resume": {
+        "default": "mdi:play"
+      },
+      "stop": {
+        "default": "mdi:stop"
+      }
+    },
+    "switch": {
+      "light": {
+        "default": "mdi:lightbulb",
+        "state": {
+          "off": "mdi:lightbulb-off"
+        }
+      },
+      "power": {
+        "default": "mdi:power-plug",
+        "state": {
+          "off": "mdi:power-plug-off"
+        }
+      }
+    },
+    "image": {
+      "preview": {
+        "default": "mdi:image-outline"
+      }
+    },
+    "event": {
+      "print": {
+        "default": "mdi:printer-3d"
+      }
+    },
+    "camera": {
+      "camera": {
+        "default": "mdi:cctv"
+      },
+      "camera_extra": {
+        "default": "mdi:cctv"
+      }
+    }
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect 3D-PrintDash",
+        "description": "Address of 3D-PrintDash and the key from 3D-PrintDash → Settings → About → Home Assistant integration.",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "token": "Key"
+        },
+        "data_description": {
+          "host": "IP address or name of the computer running 3D-PrintDash, e.g. 192.168.1.10",
+          "port": "Port of 3D-PrintDash (default 8090)",
+          "token": "Shown in 3D-PrintDash under Settings → About"
+        }
+      },
+      "hassio_confirm": {
+        "title": "3D-PrintDash found",
+        "description": "Set up the 3D-PrintDash app as integration? Your printers become devices in Home Assistant."
+      },
+      "reauth_confirm": {
+        "title": "New key for 3D-PrintDash",
+        "description": "The key no longer works, e.g. after \"New key\" in 3D-PrintDash. Enter the current key from Settings → About.",
+        "data": {
+          "token": "Key"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "3D-PrintDash cannot be reached at this address.",
+      "invalid_auth": "The key is wrong.",
+      "too_old": "3D-PrintDash is too old. Please update the app first."
+    },
+    "abort": {
+      "already_configured": "3D-PrintDash is already set up.",
+      "cannot_connect": "3D-PrintDash cannot be reached.",
+      "invalid_auth": "The key is wrong.",
+      "too_old": "3D-PrintDash is too old. Please update the app first.",
+      "reauth_successful": "The new key works."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "name": "Status",
+        "state": {
+          "off": "Off",
+          "offline": "Offline",
+          "idle": "Idle",
+          "preparing": "Preparing",
+          "printing": "Printing",
+          "paused": "Paused",
+          "finished": "Finished",
+          "failed": "Failed",
+          "cancelled": "Cancelled",
+          "error": "Error"
+        }
+      },
+      "progress": {
+        "name": "Progress"
+      },
+      "remaining": {
+        "name": "Time left"
+      },
+      "finish": {
+        "name": "Finish time"
+      },
+      "layer": {
+        "name": "Layer"
+      },
+      "file": {
+        "name": "File"
+      },
+      "power": {
+        "name": "Power"
+      },
+      "temp_nozzle": {
+        "name": "Nozzle"
+      },
+      "temp_bed": {
+        "name": "Bed"
+      },
+      "temp_chamber": {
+        "name": "Chamber"
+      },
+      "temp_tool": {
+        "name": "Nozzle {tool}"
+      },
+      "ams_humidity": {
+        "name": "AMS {ams} humidity"
+      },
+      "ams_temperature": {
+        "name": "AMS {ams} temperature"
+      },
+      "slot": {
+        "name": "Filament {slot}"
+      },
+      "spools": {
+        "name": "Spools in stock"
+      },
+      "spools_low": {
+        "name": "Spools running low"
+      },
+      "filament_kg": {
+        "name": "Filament in stock"
+      },
+      "dryer_state": {
+        "name": "Dryer {chamber}",
+        "state": {
+          "idle": "Off",
+          "drying": "Drying",
+          "paused": "Paused",
+          "offline": "Not connected"
+        }
+      },
+      "dryer_temperature": {
+        "name": "Dryer {chamber} temperature"
+      },
+      "dryer_humidity": {
+        "name": "Dryer {chamber} humidity"
+      },
+      "dryer_remaining": {
+        "name": "Dryer {chamber} time left"
+      }
+    },
+    "binary_sensor": {
+      "online": {
+        "name": "Online",
+        "state": {
+          "on": "Online",
+          "off": "Offline"
+        }
+      },
+      "printing": {
+        "name": "Print",
+        "state": {
+          "on": "Running",
+          "off": "No print"
+        }
+      },
+      "problem": {
+        "name": "Problem",
+        "state": {
+          "on": "Error",
+          "off": "No problem"
+        }
+      }
+    },
+    "camera": {
+      "camera": {
+        "name": "Camera"
+      },
+      "camera_extra": {
+        "name": "Camera"
+      }
+    },
+    "image": {
+      "preview": {
+        "name": "Print preview"
+      }
+    },
+    "button": {
+      "pause": {
+        "name": "Pause"
+      },
+      "resume": {
+        "name": "Resume"
+      },
+      "stop": {
+        "name": "Stop"
+      }
+    },
+    "switch": {
+      "light": {
+        "name": "Light"
+      },
+      "power": {
+        "name": "Power"
+      }
+    },
+    "event": {
+      "print": {
+        "name": "Print",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "started": "Started",
+              "finished": "Finished",
+              "failed": "Failed",
+              "cancelled": "Cancelled"
+            }
+          }
+        }
+      }
+    }
+  }
+}
