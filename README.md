@@ -10,6 +10,8 @@ Home Assistant – with ready-made dashboard cards and for automations. Everythi
 <img src="images/printer-side.png" width="560" alt="Printer card, values on the side">
 
 > This integration needs the 3D-PrintDash app (version 0.4.0 or newer). It does not talk to the printers itself.
+>
+> Not to be confused with *3dprintdash.com* (a 3D printing service) – that is a different product.
 
 ## What you get
 
@@ -88,6 +90,8 @@ Deine 3D-Drucker aus [3D-PrintDash](https://github.com/Freaky-Jay-22/3d-printdas
 Home Assistant – für Dashboards und Automationen. Alles bleibt lokal.
 
 > Die Integration braucht die App 3D-PrintDash (ab Version 0.4.0). Sie spricht nicht selbst mit den Druckern.
+>
+> Nicht zu verwechseln mit *3dprintdash.com* (ein 3D-Druck-Service) – das ist ein anderes Produkt.
 
 **Pro Drucker:** Status, Fortschritt, Restzeit, Fertig um, Schicht, Datei, Temperaturen aller Düsen, Bett und
 Kammer, Filament pro Fach oder Werkzeugkopf, AMS-Feuchte und -Temperatur, Online / Druckt / Problem, Steckdose

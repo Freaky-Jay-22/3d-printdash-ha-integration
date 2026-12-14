@@ -9,10 +9,15 @@ import voluptuous as vol
 from homeassistant.config_entries import ConfigFlow, ConfigFlowResult
 from homeassistant.const import CONF_HOST, CONF_PORT
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
+from homeassistant.helpers.selector import TextSelector, TextSelectorConfig, TextSelectorType
 from homeassistant.helpers.service_info.hassio import HassioServiceInfo
 
 from .api import PrintDashApi, PrintDashAuthError, PrintDashError
 from .const import API_VERSION, CONF_TOKEN, DEFAULT_PORT, DOMAIN
+
+
+# the key can stop prints and switch plugs: hidden while typing
+KEY_SELECTOR = TextSelector(TextSelectorConfig(type=TextSelectorType.PASSWORD))
 
 
 class PrintDashConfigFlow(ConfigFlow, domain=DOMAIN):
@@ -51,7 +56,7 @@ class PrintDashConfigFlow(ConfigFlow, domain=DOMAIN):
         schema = vol.Schema({
             vol.Required(CONF_HOST, default=(user_input or {}).get(CONF_HOST, "")): str,
             vol.Required(CONF_PORT, default=(user_input or {}).get(CONF_PORT, DEFAULT_PORT)): int,
-            vol.Required(CONF_TOKEN): str,
+            vol.Required(CONF_TOKEN): KEY_SELECTOR,
         })
         return self.async_show_form(step_id="user", data_schema=schema, errors=errors)
 
@@ -86,5 +91,5 @@ class PrintDashConfigFlow(ConfigFlow, domain=DOMAIN):
                 errors["base"] = error
             else:
                 return self.async_update_reload_and_abort(entry, data=data)
-        return self.async_show_form(step_id="reauth_confirm", data_schema=vol.Schema({vol.Required(CONF_TOKEN): str}),
+        return self.async_show_form(step_id="reauth_confirm", data_schema=vol.Schema({vol.Required(CONF_TOKEN): KEY_SELECTOR}),
                                     errors=errors)

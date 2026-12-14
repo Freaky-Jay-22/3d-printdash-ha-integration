@@ -171,7 +171,8 @@ class PrintDashPrinterCard extends HTMLElement {
   _st(id) { return id ? this._hass.states[id] : undefined; }
 
   _build() {
-    this.attachShadow?.({ mode: "open" });
+    // setConfig can run again on the same card (editor): attach only once, then rebuild the content
+    if (!this.shadowRoot) this.attachShadow?.({ mode: "open" });
     const root = this.shadowRoot || this;
     root.innerHTML = `
       <style>${CSS}</style>
